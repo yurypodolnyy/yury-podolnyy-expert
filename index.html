@@ -1,0 +1,781 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-theme="paper">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Yury Podolnyy — Dubai Real Estate Marketing Strategist</title>
+<meta name="description" content="Marketing transformation leader behind AED 30B+ in annual real estate sales across Dubai. Strategy, growth systems, and sell-out launches.">
+<meta name="theme-color" content="#F2EBDF">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%231B1815'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-family='Georgia,serif' font-style='italic' font-size='20' fill='%23B0823A'%3EY%3C/text%3E%3C/svg%3E">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,200..900,0..100;1,9..144,200..900,0..100&family=Geist:wght@300..700&family=Tajawal:wght@300;400;500;700;900&family=Amiri:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --paper:#F2EBDF;
+  --paper-2:#EAE0CE;
+  --ink:#1B1815;
+  --ink-2:#3A332D;
+  --gold:#B0823A;
+  --gold-deep:#8C6428;
+  --teal:#1F3A3A;
+  --rust:#9C4422;
+  --line:rgba(27,24,21,0.12);
+  --line-strong:rgba(27,24,21,0.32);
+  --grid: 1.2rem;
+  --max: 1280px;
+
+  --f-display:"Fraunces","DM Serif Display",Georgia,serif;
+  --f-body:"Geist","Inter",system-ui,sans-serif;
+  --f-arabic:"Tajawal","Amiri","Geist",sans-serif;
+  --f-arabic-display:"Amiri","Tajawal",serif;
+}
+
+*{box-sizing:border-box;margin:0;padding:0;-webkit-text-size-adjust:100%}
+html,body{background:var(--paper);color:var(--ink);font-family:var(--f-body);font-weight:400;line-height:1.5;letter-spacing:-0.005em}
+html[lang="ar"]{font-family:var(--f-arabic);letter-spacing:0}
+html{scroll-behavior:smooth}
+body{overflow-x:hidden;min-height:100vh}
+img,svg{display:block;max-width:100%}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+a{color:inherit;text-decoration:none}
+
+/* ---------- Grain + atmosphere ---------- */
+body::before{
+  content:"";position:fixed;inset:0;pointer-events:none;z-index:1;mix-blend-mode:multiply;opacity:.32;
+  background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='220' height='220'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='1.1' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .25 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
+}
+body::after{
+  content:"";position:fixed;inset:auto -10vw -40vh -10vw;height:80vh;pointer-events:none;z-index:0;
+  background:radial-gradient(60% 60% at 50% 100%, rgba(176,130,58,.18), transparent 60%);
+  filter:blur(20px);
+}
+
+/* ---------- Layout primitives ---------- */
+.wrap{max-width:var(--max);margin:0 auto;padding:0 clamp(1.2rem,3vw,2.4rem);position:relative;z-index:2}
+.eyebrow{font-family:var(--f-body);font-size:.72rem;letter-spacing:.22em;text-transform:uppercase;color:var(--ink-2);font-weight:500}
+html[lang="ar"] .eyebrow{letter-spacing:.05em;font-weight:500}
+
+/* ---------- Top bar ---------- */
+header.top{
+  position:fixed;top:0;left:0;right:0;z-index:50;
+  display:flex;align-items:center;justify-content:space-between;
+  padding:1rem clamp(1.2rem,3vw,2.4rem);
+  background:linear-gradient(to bottom, rgba(242,235,223,.92), rgba(242,235,223,.6));
+  backdrop-filter:saturate(120%) blur(8px);
+  -webkit-backdrop-filter:saturate(120%) blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.brand{display:flex;align-items:center;gap:.7rem;font-family:var(--f-display);font-style:italic;font-size:1.05rem;font-weight:500}
+.brand .mark{
+  width:34px;height:34px;border-radius:50%;
+  background:var(--ink);color:var(--paper);
+  display:grid;place-items:center;
+  font-style:italic;font-weight:600;font-size:1rem;
+  letter-spacing:.02em;
+  box-shadow:inset 0 0 0 1px var(--gold);
+}
+nav.langs{display:flex;align-items:center;gap:.15rem;border:1px solid var(--line-strong);border-radius:999px;padding:.2rem;background:rgba(242,235,223,.5)}
+nav.langs button{
+  padding:.45rem .85rem;font-size:.74rem;letter-spacing:.18em;text-transform:uppercase;
+  border-radius:999px;color:var(--ink-2);font-weight:500;transition:.25s ease;
+}
+nav.langs button[aria-pressed="true"]{background:var(--ink);color:var(--paper)}
+nav.langs button:hover{color:var(--ink)}
+
+/* ---------- Hero ---------- */
+section.hero{position:relative;padding:11rem 0 5rem;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.4fr .9fr;gap:3rem;align-items:end}
+@media (max-width:880px){.hero-grid{grid-template-columns:1fr;gap:1.5rem}}
+
+.hero h1{
+  font-family:var(--f-display);font-weight:300;font-style:normal;
+  font-size:clamp(3.4rem,9.5vw,9rem);line-height:.92;letter-spacing:-0.035em;color:var(--ink);
+  font-variation-settings:"opsz" 144,"SOFT" 30;
+}
+html[lang="ar"] .hero h1{font-family:var(--f-arabic-display);font-size:clamp(3rem,8vw,7.5rem);line-height:1.1;letter-spacing:0;font-weight:700}
+.hero h1 em{font-style:italic;color:var(--gold-deep);font-weight:400;font-variation-settings:"opsz" 144,"SOFT" 80}
+html[lang="ar"] .hero h1 em{font-style:normal;color:var(--gold-deep);font-weight:700}
+
+.hero .sub{
+  font-family:var(--f-display);font-style:italic;font-weight:400;
+  font-size:clamp(1.05rem,1.6vw,1.35rem);color:var(--ink-2);max-width:38ch;margin-top:1.4rem;line-height:1.45;
+  font-variation-settings:"opsz" 18;
+}
+html[lang="ar"] .hero .sub{font-family:var(--f-arabic);font-style:normal;font-weight:400}
+
+.hero-meta{display:flex;flex-wrap:wrap;gap:1.2rem 2rem;margin-top:1.8rem}
+.hero-meta div{display:flex;flex-direction:column;gap:.25rem}
+.hero-meta b{font-family:var(--f-display);font-size:1.05rem;font-weight:500;font-style:italic}
+html[lang="ar"] .hero-meta b{font-family:var(--f-arabic);font-style:normal;font-weight:700}
+.hero-meta span{font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;color:var(--ink-2);font-weight:500}
+
+.hero-portrait{
+  position:relative;aspect-ratio:4/5;border-radius:2px;overflow:hidden;
+  background:
+    radial-gradient(120% 80% at 100% 0%, rgba(176,130,58,.35), transparent 60%),
+    linear-gradient(160deg, #2a2522 0%, #1B1815 50%, #0E0C0B 100%);
+  border:1px solid var(--line-strong);
+  box-shadow:0 30px 60px -30px rgba(27,24,21,.45);
+}
+.hero-portrait::after{
+  content:"";position:absolute;inset:0;
+  background:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 1000'><defs><pattern id='dots' width='14' height='14' patternUnits='userSpaceOnUse'><circle cx='1' cy='1' r='1' fill='%23B0823A' opacity='.14'/></pattern></defs><rect width='800' height='1000' fill='url(%23dots)'/><g stroke='%23B0823A' stroke-width='.7' opacity='.45' fill='none'><circle cx='400' cy='620' r='220'/><circle cx='400' cy='620' r='160'/><circle cx='400' cy='620' r='100'/></g><g fill='%23B0823A' opacity='.7'><circle cx='400' cy='620' r='4'/></g></svg>");
+  background-size:cover;mix-blend-mode:screen;
+}
+.hero-portrait .marker{position:absolute;left:1.2rem;bottom:1.2rem;color:var(--paper);display:flex;flex-direction:column;gap:.2rem}
+.hero-portrait .marker b{font-family:var(--f-display);font-style:italic;font-size:1rem;color:#E5C58E}
+.hero-portrait .marker span{font-size:.66rem;letter-spacing:.22em;text-transform:uppercase;opacity:.7}
+
+/* Marquee credentials */
+.creds{margin-top:5rem;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:1.6rem 0;overflow:hidden}
+.creds-row{display:flex;gap:3rem;align-items:center;animation:slide 40s linear infinite;width:max-content}
+@keyframes slide{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+html[dir="rtl"] .creds-row{animation-direction:reverse}
+.creds-row span{font-family:var(--f-display);font-style:italic;color:var(--ink-2);white-space:nowrap;font-size:1rem;font-weight:400}
+html[lang="ar"] .creds-row span{font-family:var(--f-arabic);font-style:normal;font-weight:500}
+.creds-row span::after{content:"·";margin-inline-start:3rem;color:var(--gold)}
+
+/* ---------- Stats ribbon ---------- */
+section.stats{padding:5rem 0 2rem}
+.stat-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border-top:1px solid var(--line)}
+@media (max-width:880px){.stat-grid{grid-template-columns:repeat(2,1fr)}}
+.stat{
+  border-bottom:1px solid var(--line);border-inline-end:1px solid var(--line);
+  padding:2.4rem 1.6rem;display:flex;flex-direction:column;gap:.6rem;position:relative;
+}
+.stat:last-child{border-inline-end:0}
+@media (max-width:880px){.stat:nth-child(even){border-inline-end:0}.stat:nth-child(2){border-inline-end:0}}
+.stat .num{
+  font-family:var(--f-display);font-weight:300;font-size:clamp(2.5rem,5vw,4.4rem);line-height:.95;color:var(--ink);
+  font-variation-settings:"opsz" 144,"SOFT" 50;letter-spacing:-0.03em;
+}
+html[lang="ar"] .stat .num{font-family:var(--f-arabic-display);font-weight:700}
+.stat .num em{font-style:italic;color:var(--gold-deep);font-variation-settings:"opsz" 144,"SOFT" 100}
+.stat .lbl{font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;color:var(--ink-2);max-width:22ch;font-weight:500}
+html[lang="ar"] .stat .lbl{letter-spacing:0;font-size:.85rem}
+
+/* ---------- Section heading ---------- */
+.section-head{display:grid;grid-template-columns:auto 1fr;gap:2rem;align-items:end;padding:5rem 0 2.5rem;border-top:1px solid var(--line)}
+.section-head h2{
+  font-family:var(--f-display);font-weight:300;font-size:clamp(2.4rem,5vw,4.2rem);line-height:1;letter-spacing:-0.025em;
+  font-variation-settings:"opsz" 144,"SOFT" 30;
+}
+html[lang="ar"] .section-head h2{font-family:var(--f-arabic-display);font-weight:700;letter-spacing:0;line-height:1.15}
+.section-head h2 em{font-style:italic;color:var(--gold-deep);font-variation-settings:"opsz" 144,"SOFT" 100}
+.section-head .num-tag{font-family:var(--f-display);font-style:italic;color:var(--gold);font-size:1.4rem;align-self:start;margin-top:.4rem}
+.section-head .lead{font-family:var(--f-display);font-style:italic;color:var(--ink-2);font-size:1.05rem;max-width:55ch;line-height:1.5;justify-self:end;text-align:end}
+html[lang="ar"] .section-head .lead{font-family:var(--f-arabic);font-style:normal}
+@media (max-width:880px){.section-head{grid-template-columns:1fr}.section-head .lead{justify-self:start;text-align:start}}
+
+/* ---------- Pulse / data ---------- */
+section.pulse{padding-bottom:3rem}
+.pulse-grid{display:grid;grid-template-columns:1.2fr 1fr;gap:1.2rem}
+@media (max-width:980px){.pulse-grid{grid-template-columns:1fr}}
+
+.card{
+  background:var(--paper-2);border:1px solid var(--line);border-radius:4px;padding:1.8rem;position:relative;
+  overflow:hidden;
+}
+.card.dark{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.card.dark .eyebrow{color:rgba(242,235,223,.55)}
+
+.kpi-headline{display:flex;align-items:baseline;gap:1rem;margin-top:.8rem}
+.kpi-headline .big{
+  font-family:var(--f-display);font-weight:300;font-size:clamp(2.6rem,6vw,4.6rem);line-height:.95;
+  font-variation-settings:"opsz" 144,"SOFT" 40;letter-spacing:-0.03em;
+}
+html[lang="ar"] .kpi-headline .big{font-family:var(--f-arabic-display);font-weight:700}
+.kpi-headline .unit{font-family:var(--f-display);font-style:italic;font-size:1.1rem;color:var(--gold)}
+.kpi-sub{margin-top:.3rem;font-size:.85rem;color:var(--ink-2)}
+.card.dark .kpi-sub{color:rgba(242,235,223,.7)}
+
+.delta{display:inline-flex;align-items:center;gap:.35rem;font-size:.8rem;font-weight:500;padding:.2rem .55rem;border-radius:999px;border:1px solid currentColor}
+.delta.up{color:#1F5E3A}
+.delta.down{color:#9C2222}
+.delta.flat{color:var(--ink-2)}
+
+.compare-grid{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:1.2rem}
+.compare{background:rgba(27,24,21,.04);padding:.95rem 1rem;border-radius:3px;display:flex;flex-direction:column;gap:.3rem}
+.card.dark .compare{background:rgba(242,235,223,.06)}
+.compare .lbl{font-size:.68rem;letter-spacing:.18em;text-transform:uppercase;color:var(--ink-2);font-weight:500}
+.card.dark .compare .lbl{color:rgba(242,235,223,.55)}
+.compare .v{font-family:var(--f-display);font-size:1.45rem;font-weight:400;font-style:italic}
+html[lang="ar"] .compare .v{font-family:var(--f-arabic);font-style:normal;font-weight:700}
+
+/* Sparkline / chart */
+.chart{margin-top:1.2rem}
+.bars{display:grid;grid-template-columns:repeat(8,1fr);gap:.4rem;align-items:end;height:160px}
+.bar{position:relative;background:linear-gradient(to top, var(--gold-deep), var(--gold));border-radius:2px 2px 0 0;transition:.4s ease}
+.bar.last{background:linear-gradient(to top, var(--ink), #4a3f30);box-shadow:0 -2px 0 var(--gold)}
+.bar:hover{filter:brightness(1.1)}
+.bar-axis{display:grid;grid-template-columns:repeat(8,1fr);gap:.4rem;margin-top:.5rem;font-size:.62rem;color:var(--ink-2);letter-spacing:.05em;text-align:center}
+html[lang="ar"] .bar-axis{font-size:.7rem}
+
+/* Table */
+.tbl{margin-top:1.5rem;border:1px solid var(--line);border-radius:4px;overflow:hidden;background:var(--paper)}
+.tbl table{width:100%;border-collapse:collapse;font-size:.92rem}
+.tbl th,.tbl td{padding:.85rem 1rem;text-align:start;border-bottom:1px solid var(--line)}
+.tbl th{font-weight:500;font-size:.7rem;letter-spacing:.18em;text-transform:uppercase;color:var(--ink-2);background:rgba(176,130,58,.06)}
+html[lang="ar"] .tbl th{letter-spacing:0;font-size:.85rem;font-weight:700}
+.tbl tr:last-child td{border-bottom:0}
+.tbl td .v{font-family:var(--f-display);font-style:italic;font-weight:500}
+html[lang="ar"] .tbl td .v{font-family:var(--f-arabic);font-style:normal;font-weight:700}
+.tbl tr.last-row{background:rgba(176,130,58,.08)}
+.tbl tr.last-row td:first-child::before{content:"●";color:var(--gold-deep);margin-inline-end:.5rem}
+
+.note{margin-top:1rem;font-size:.78rem;color:var(--ink-2);font-style:italic;line-height:1.5}
+html[lang="ar"] .note{font-style:normal;font-size:.85rem}
+
+/* ---------- Experience ---------- */
+section.exp{padding:3rem 0 5rem}
+.exp-list{display:flex;flex-direction:column;border-top:1px solid var(--line)}
+.exp-item{display:grid;grid-template-columns:120px 1fr 1.2fr;gap:2rem;padding:2rem 0;border-bottom:1px solid var(--line);position:relative;cursor:pointer;transition:.3s ease}
+.exp-item:hover{background:rgba(176,130,58,.04)}
+.exp-item:hover .exp-role{color:var(--gold-deep)}
+@media (max-width:880px){.exp-item{grid-template-columns:1fr;gap:.5rem}}
+.exp-year{font-family:var(--f-display);font-style:italic;color:var(--ink-2);font-size:.95rem;padding-top:.4rem}
+.exp-role{font-family:var(--f-display);font-weight:400;font-size:clamp(1.4rem,2.5vw,2rem);line-height:1.15;letter-spacing:-0.01em;transition:.3s ease;font-variation-settings:"opsz" 80}
+html[lang="ar"] .exp-role{font-family:var(--f-arabic-display);font-weight:700;line-height:1.3}
+.exp-role .co{display:block;font-style:italic;color:var(--gold-deep);font-size:.85em;margin-top:.2rem;font-weight:300;font-variation-settings:"opsz" 80,"SOFT" 100}
+html[lang="ar"] .exp-role .co{font-style:normal;font-weight:500}
+.exp-desc{color:var(--ink-2);font-size:.95rem;line-height:1.55;padding-top:.4rem}
+
+/* ---------- Skills ---------- */
+section.skills{padding:3rem 0 5rem}
+.skill-cluster{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;margin-top:1rem}
+@media (max-width:880px){.skill-cluster{grid-template-columns:1fr}}
+.cluster{
+  background:var(--paper-2);border:1px solid var(--line);padding:1.6rem;border-radius:4px;
+  display:flex;flex-direction:column;gap:.6rem;position:relative;
+}
+.cluster h3{font-family:var(--f-display);font-style:italic;font-weight:400;font-size:1.4rem;color:var(--ink);font-variation-settings:"opsz" 80,"SOFT" 80}
+html[lang="ar"] .cluster h3{font-family:var(--f-arabic);font-style:normal;font-weight:700}
+.cluster ul{list-style:none;display:flex;flex-direction:column;gap:.35rem;font-size:.92rem;color:var(--ink-2)}
+.cluster li::before{content:"—";margin-inline-end:.5rem;color:var(--gold)}
+.cluster .num-mark{position:absolute;top:.8rem;inset-inline-end:1rem;font-family:var(--f-display);font-style:italic;color:var(--gold);font-size:.85rem}
+
+/* ---------- Contact ---------- */
+section.contact{padding:5rem 0 6rem;border-top:1px solid var(--line);position:relative}
+.contact-grid{display:grid;grid-template-columns:1.6fr 1fr;gap:3rem;align-items:start}
+@media (max-width:880px){.contact-grid{grid-template-columns:1fr}}
+.contact h2{
+  font-family:var(--f-display);font-weight:200;font-size:clamp(2.5rem,7vw,5.5rem);line-height:.95;letter-spacing:-0.03em;
+  font-variation-settings:"opsz" 144,"SOFT" 50;
+}
+html[lang="ar"] .contact h2{font-family:var(--f-arabic-display);font-weight:700;letter-spacing:0;line-height:1.15}
+.contact h2 em{font-style:italic;color:var(--gold-deep);font-variation-settings:"opsz" 144,"SOFT" 100}
+.contact-list{display:flex;flex-direction:column;gap:1rem;margin-top:.5rem}
+.contact-list a{display:flex;flex-direction:column;gap:.2rem;padding:1rem 0;border-bottom:1px solid var(--line);transition:.3s ease}
+.contact-list a:hover{padding-inline-start:1rem;border-bottom-color:var(--gold-deep)}
+.contact-list a span{font-size:.7rem;letter-spacing:.18em;text-transform:uppercase;color:var(--ink-2);font-weight:500}
+.contact-list a b{font-family:var(--f-display);font-style:italic;font-weight:400;font-size:1.3rem;color:var(--ink);font-variation-settings:"opsz" 80,"SOFT" 80}
+html[lang="ar"] .contact-list a b{font-family:var(--f-arabic);font-style:normal;font-weight:500}
+
+/* ---------- Footer ---------- */
+footer{padding:2rem 0 3rem;border-top:1px solid var(--line);font-size:.78rem;color:var(--ink-2);display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem}
+footer .left{font-family:var(--f-display);font-style:italic}
+html[lang="ar"] footer .left{font-family:var(--f-arabic);font-style:normal}
+
+/* ---------- Reveal animation ---------- */
+.reveal{opacity:0;transform:translateY(20px);transition:opacity .9s ease, transform .9s cubic-bezier(.2,.7,.2,1)}
+.reveal.in{opacity:1;transform:none}
+
+/* RTL fixes */
+html[dir="rtl"] body::after{transform:scaleX(-1)}
+html[dir="rtl"] .hero-portrait{order:-1}
+@media (max-width:880px){html[dir="rtl"] .hero-portrait{order:0}}
+
+/* Scrollbar */
+*::-webkit-scrollbar{width:10px;height:10px}
+*::-webkit-scrollbar-track{background:var(--paper-2)}
+*::-webkit-scrollbar-thumb{background:var(--line-strong);border-radius:6px}
+
+::selection{background:var(--gold);color:var(--ink)}
+
+/* ---------- Corgi mascot (sticky walker) ---------- */
+.corgi{
+  position:fixed;left:0;bottom:14px;z-index:55;width:120px;height:auto;
+  pointer-events:none;
+  transform:translateX(0) scaleX(1);
+  transition:transform .55s cubic-bezier(.2,.7,.2,1);
+  filter:drop-shadow(0 6px 10px rgba(27,24,21,.25));
+  will-change:transform;
+}
+.corgi.flip{transform:translateX(var(--cx,0)) scaleX(-1)}
+.corgi:not(.flip){transform:translateX(var(--cx,0)) scaleX(1)}
+.corgi-track{
+  position:fixed;left:0;right:0;bottom:0;height:60px;pointer-events:none;z-index:54;
+  background:linear-gradient(to top, rgba(176,130,58,.12), transparent);
+}
+@media (max-width:520px){.corgi{width:90px}}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="brand">
+    <span class="mark">Y</span>
+    <span data-i18n="brand">Yury Podolnyy</span>
+  </div>
+  <nav class="langs" aria-label="Language">
+    <button data-lang="en" aria-pressed="true">EN</button>
+    <button data-lang="ru">RU</button>
+    <button data-lang="ar">عربي</button>
+  </nav>
+</header>
+
+<main>
+
+<section class="hero wrap">
+  <div class="hero-grid">
+    <div>
+      <span class="eyebrow reveal" data-i18n="hero.eyebrow">Marketing Transformation · Dubai</span>
+      <h1 class="reveal" style="margin-top:1.2rem">
+        <span data-i18n="hero.title.l1">Yury</span><br>
+        <em data-i18n="hero.title.l2">Podolnyy.</em>
+      </h1>
+      <p class="sub reveal" data-i18n="hero.sub">Architect of revenue systems behind AED&nbsp;30B+ in annual real-estate sales across Dubai.</p>
+      <div class="hero-meta reveal">
+        <div><span data-i18n="hero.meta.l1">Based in</span><b>Dubai, UAE</b></div>
+        <div><span data-i18n="hero.meta.l2">Experience</span><b data-i18n="hero.meta.l2v">15+ years</b></div>
+        <div><span data-i18n="hero.meta.l3">Languages</span><b>EN · RU · ID</b></div>
+      </div>
+    </div>
+    <div class="hero-portrait reveal" aria-hidden="true">
+      <div class="marker">
+        <b data-i18n="hero.portrait.t">Strategy → Execution</b>
+        <span data-i18n="hero.portrait.s">Real estate · PropTech · Luxury</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="creds">
+    <div class="creds-row" id="creds-row"></div>
+  </div>
+</section>
+
+<section class="stats wrap">
+  <div class="section-head">
+    <span class="num-tag">01</span>
+    <h2 data-i18n="stats.title">Numbers <em data-i18n="stats.title.em">that speak.</em></h2>
+    <p class="lead" data-i18n="stats.lead">A track record built across multi-market operations, structured around accountability, governance and KPI-driven execution.</p>
+  </div>
+  <div class="stat-grid">
+    <div class="stat reveal"><div class="num">AED&nbsp;<em>30B+</em></div><div class="lbl" data-i18n="stats.s1">Annual sales scaled at peak</div></div>
+    <div class="stat reveal"><div class="num">AED&nbsp;<em>100B+</em></div><div class="lbl" data-i18n="stats.s2">Portfolio exposure managed</div></div>
+    <div class="stat reveal"><div class="num">1 → <em>120+</em></div><div class="lbl" data-i18n="stats.s3">Marketing & IT team built and led</div></div>
+    <div class="stat reveal"><div class="num"><em>200–300%</em></div><div class="lbl" data-i18n="stats.s4">ROI delivered on large-scale digital campaigns</div></div>
+  </div>
+</section>
+
+<section class="pulse wrap">
+  <div class="section-head">
+    <span class="num-tag">02</span>
+    <h2 data-i18n="pulse.title">Dubai <em data-i18n="pulse.title.em">market pulse.</em></h2>
+    <p class="lead" data-i18n="pulse.lead">An operator's read on the last 8 weeks of Dubai real-estate transactions — value, velocity, and the shift toward strategic acquisitions.</p>
+  </div>
+
+  <div class="pulse-grid">
+    <div class="card dark reveal">
+      <span class="eyebrow" data-i18n="pulse.card1.eyebrow">Last week · Apr 26 – May 2, 2026</span>
+      <div class="kpi-headline">
+        <span class="big">11.5</span>
+        <span class="unit">AED&nbsp;Bn</span>
+      </div>
+      <div class="kpi-sub" data-i18n="pulse.card1.sub">≈ 3,540 sales transactions across residential, plot and building segments.</div>
+      <div style="margin-top:1rem;display:flex;gap:.5rem;flex-wrap:wrap">
+        <span class="delta up">▲ 5.0% <span data-i18n="pulse.card1.wow">WoW</span></span>
+        <span class="delta up">▲ 8.4% <span data-i18n="pulse.card1.mom">MoM (April vs March)</span></span>
+        <span class="delta up">▲ 55.1% <span data-i18n="pulse.card1.yoy">YoY (April 2025)</span></span>
+      </div>
+
+      <div class="chart">
+        <div class="bars" id="bars"></div>
+        <div class="bar-axis" id="bar-axis"></div>
+      </div>
+    </div>
+
+    <div class="card reveal">
+      <span class="eyebrow" data-i18n="pulse.card2.eyebrow">Comparative read</span>
+      <div class="compare-grid">
+        <div class="compare">
+          <span class="lbl" data-i18n="pulse.card2.l1">Same week · 2025</span>
+          <span class="v">AED 7.4 Bn</span>
+        </div>
+        <div class="compare">
+          <span class="lbl" data-i18n="pulse.card2.l2">YoY value Δ</span>
+          <span class="v" style="color:#1F5E3A">+55.4%</span>
+        </div>
+        <div class="compare">
+          <span class="lbl" data-i18n="pulse.card2.l3">April 2026 total</span>
+          <span class="v">AED 50.5 Bn</span>
+        </div>
+        <div class="compare">
+          <span class="lbl" data-i18n="pulse.card2.l4">March 2026 total</span>
+          <span class="v">AED 49.3 Bn</span>
+        </div>
+        <div class="compare">
+          <span class="lbl" data-i18n="pulse.card2.l5">Off-plan share</span>
+          <span class="v">82.5%</span>
+        </div>
+        <div class="compare">
+          <span class="lbl" data-i18n="pulse.card2.l6">Cash transactions</span>
+          <span class="v">67%</span>
+        </div>
+      </div>
+      <p class="note" data-i18n="pulse.card2.note">Source: Dubai Land Department (DLD) · Dubai REST · Property Monitor weekly trackers, March 1 – May 2, 2026.</p>
+    </div>
+  </div>
+
+  <div class="tbl reveal" style="margin-top:1.5rem">
+    <table>
+      <thead>
+        <tr>
+          <th>#</th>
+          <th data-i18n="pulse.tbl.h1">Week</th>
+          <th data-i18n="pulse.tbl.h2">Value (AED Bn)</th>
+          <th data-i18n="pulse.tbl.h3">Transactions</th>
+          <th data-i18n="pulse.tbl.h4">Δ WoW</th>
+          <th data-i18n="pulse.tbl.h5">Note</th>
+        </tr>
+      </thead>
+      <tbody id="weekly-body"></tbody>
+    </table>
+  </div>
+</section>
+
+<section class="exp wrap">
+  <div class="section-head">
+    <span class="num-tag">03</span>
+    <h2 data-i18n="exp.title">Selected <em data-i18n="exp.title.em">trajectory.</em></h2>
+    <p class="lead" data-i18n="exp.lead">From scaling a global luxury developer's marketing engine to turning a brokerage profitable in six months — operating at the seam of strategy and execution.</p>
+  </div>
+  <div class="exp-list" id="exp-list"></div>
+</section>
+
+<section class="skills wrap">
+  <div class="section-head">
+    <span class="num-tag">04</span>
+    <h2 data-i18n="skills.title">Operating <em data-i18n="skills.title.em">capabilities.</em></h2>
+    <p class="lead" data-i18n="skills.lead">Where strategy becomes structure and structure becomes measurable, repeatable revenue.</p>
+  </div>
+  <div class="skill-cluster" id="skills-grid"></div>
+</section>
+
+<section class="contact wrap">
+  <div class="contact-grid">
+    <div>
+      <span class="eyebrow">05 — <span data-i18n="contact.eyebrow">Direct line</span></span>
+      <h2 style="margin-top:1.2rem">
+        <span data-i18n="contact.title.l1">Let's build the next</span><br>
+        <em data-i18n="contact.title.l2">growth system.</em>
+      </h2>
+      <p class="sub" style="font-family:var(--f-display);font-style:italic;color:var(--ink-2);font-size:1.1rem;margin-top:1.2rem;max-width:46ch;line-height:1.5" data-i18n="contact.body">For fractional CMO engagements, growth advisory, transformation programs, and PropTech go-to-market — Dubai, GCC, and beyond.</p>
+    </div>
+    <div class="contact-list">
+      <a href="mailto:yury.podolnyy@gmail.com">
+        <span data-i18n="contact.email">Email</span>
+        <b>yury.podolnyy@gmail.com</b>
+      </a>
+      <a href="tel:+971503097593">
+        <span data-i18n="contact.phone">Phone · Dubai</span>
+        <b>+971 50 309 7593</b>
+      </a>
+      <a href="https://www.linkedin.com/in/yurypodolnyy" target="_blank" rel="noopener">
+        <span>LinkedIn</span>
+        <b>linkedin.com/in/yurypodolnyy</b>
+      </a>
+    </div>
+  </div>
+  <footer>
+    <span class="left" data-i18n="footer.left">© 2026 Yury Podolnyy. Designed in Dubai.</span>
+    <span data-i18n="footer.right">Data: DLD · Dubai REST · Property Monitor</span>
+  </footer>
+</section>
+
+</main>
+
+<div class="corgi-track" aria-hidden="true"></div>
+<img class="corgi" id="corgi" src="corgi.gif" alt="" aria-hidden="true">
+
+<script>
+const I18N = {
+  en: {
+    "brand":"Yury Podolnyy",
+    "hero.eyebrow":"Marketing Transformation · Dubai",
+    "hero.title.l1":"Yury",
+    "hero.title.l2":"Podolnyy.",
+    "hero.sub":"Architect of revenue systems behind AED 30B+ in annual real-estate sales across Dubai.",
+    "hero.meta.l1":"Based in","hero.meta.l2":"Experience","hero.meta.l2v":"15+ years","hero.meta.l3":"Languages",
+    "hero.portrait.t":"Strategy → Execution","hero.portrait.s":"Real estate · PropTech · Luxury",
+    "creds":["Bentley Home","Trussardi","Elie Saab","Versace","Dolce & Gabbana","Metropolitan Premium Properties","EVA Real Estate","Mira Developments","DAMAC ecosystem","Salesforce CRM","Google · Meta scale ops"],
+    "stats.title":"Numbers","stats.title.em":"that speak.",
+    "stats.lead":"A track record built across multi-market operations, structured around accountability, governance and KPI-driven execution.",
+    "stats.s1":"Annual sales scaled at peak","stats.s2":"Portfolio exposure managed","stats.s3":"Marketing & IT team built and led","stats.s4":"ROI delivered on large-scale digital campaigns",
+    "pulse.title":"Dubai","pulse.title.em":"market pulse.",
+    "pulse.lead":"An operator's read on the last 8 weeks of Dubai real-estate transactions — value, velocity, and the shift toward strategic acquisitions.",
+    "pulse.card1.eyebrow":"Last week · Apr 26 – May 2, 2026",
+    "pulse.card1.sub":"≈ 3,540 sales transactions across residential, plot and building segments.",
+    "pulse.card1.wow":"WoW","pulse.card1.mom":"MoM (April vs March)","pulse.card1.yoy":"YoY (April 2025)",
+    "pulse.card2.eyebrow":"Comparative read",
+    "pulse.card2.l1":"Same week · 2025","pulse.card2.l2":"YoY value Δ","pulse.card2.l3":"April 2026 total","pulse.card2.l4":"March 2026 total","pulse.card2.l5":"Off-plan share","pulse.card2.l6":"Cash transactions",
+    "pulse.card2.note":"Source: Dubai Land Department (DLD) · Dubai REST · Property Monitor weekly trackers, March 1 – May 2, 2026.",
+    "pulse.tbl.h1":"Week","pulse.tbl.h2":"Value (AED Bn)","pulse.tbl.h3":"Transactions","pulse.tbl.h4":"Δ WoW","pulse.tbl.h5":"Note",
+    "exp.title":"Selected","exp.title.em":"trajectory.",
+    "exp.lead":"From scaling a global luxury developer's marketing engine to turning a brokerage profitable in six months — operating at the seam of strategy and execution.",
+    "skills.title":"Operating","skills.title.em":"capabilities.",
+    "skills.lead":"Where strategy becomes structure and structure becomes measurable, repeatable revenue.",
+    "contact.eyebrow":"Direct line",
+    "contact.title.l1":"Let's build the next","contact.title.l2":"growth system.",
+    "contact.body":"For fractional CMO engagements, growth advisory, transformation programs, and PropTech go-to-market — Dubai, GCC, and beyond.",
+    "contact.email":"Email","contact.phone":"Phone · Dubai",
+    "footer.left":"© 2026 Yury Podolnyy. Designed in Dubai.","footer.right":"Data: DLD · Dubai REST · Property Monitor",
+    "weekTpl":"Week of {date}",
+    "weeks":[
+      {d:"Mar 1 – 7",v:"11.86",t:"3,437",delta:"—",note:"Steady opening"},
+      {d:"Mar 8 – 14",v:"12.40",t:"3,730",delta:"+4.6%",note:"Off-plan demand builds"},
+      {d:"Mar 15 – 21",v:"12.80",t:"3,860",delta:"+3.2%",note:"Plot segment +14.3%"},
+      {d:"Mar 22 – 28",v:"13.14",t:"4,028",delta:"+2.7%",note:"Q1 closing surge"},
+      {d:"Mar 29 – Apr 4",v:"12.50",t:"3,810",delta:"−4.9%",note:"Transition week"},
+      {d:"Apr 5 – 11",v:"16.73",t:"4,210",delta:"+33.8%",note:"Record week"},
+      {d:"Apr 12 – 18",v:"11.30",t:"3,612",delta:"−32.5%",note:"Volume cools"},
+      {d:"Apr 19 – 25",v:"10.95",t:"3,480",delta:"−3.1%",note:"Strategic acquisitions"},
+      {d:"Apr 26 – May 2",v:"11.50",t:"3,540",delta:"+5.0%",note:"Last week · in-progress",last:true}
+    ],
+    "exp":[
+      {y:"2026 — now",r:"Strategic Advisor · Fractional CMO",co:"Independent · Dubai",d:"Building full-funnel growth systems, advising on UAE/GCC go-to-market, and applying AI to marketing operations across high-growth and PropTech ventures."},
+      {y:"2025 — 2026",r:"Managing Partner · General Manager",co:"EVA Real Estate · Dubai",d:"Turned a loss-making brokerage profitable within 6 months. Built the secondary-market department from scratch and tripled lead-to-meeting conversion via AI qualification."},
+      {y:"2024 — 2025",r:"Head of Marketing",co:"Mira Developments · Dubai",d:"Delivered full sell-out of Mira Villas by Bentley Home in 3 months. Launched Trussardi Residences with sell-out at early stage. Worked with Bentley Home, Trussardi, Elie Saab, Versace, D&G."},
+      {y:"2017 — 2024",r:"Head of Marketing",co:"Metropolitan Premium Properties · Dubai",d:"Scaled annual sales from AED 5B to AED 30B. Built marketing & IT functions from 1 to 120+ people. Managed $2–5M monthly performance budgets across Google and Meta."},
+      {y:"2015 — 2017",r:"Product & Growth Lead",co:"Golden Goose · Moscow",d:"Launched a SaaS affiliate platform from zero to break-even in 6 months. Onboarded 15,000+ publishers in 4 months. 45% MoM revenue growth."},
+      {y:"2013 — 2015",r:"Founder",co:"Digital Marketing Agency · Krasnoyarsk / Moscow",d:"Built a full-cycle digital agency. Delivered up to 50× CRO improvements and 3× client revenue growth across paid media, SEO, CRM, and conversion optimization."}
+    ],
+    "skills":[
+      {n:"01",t:"Growth Strategy",l:["Full-funnel revenue systems","Pricing & positioning for HNW/UHNW","UAE · GCC · international GTM","Web3 / tokenized real estate"]},
+      {n:"02",t:"Performance Marketing",l:["Google · Meta · Yandex at scale","$2–5M monthly budgets","SEO · CRO · CRM architecture","Lead-to-revenue funnel design"]},
+      {n:"03",t:"Transformation",l:["Org structuring & governance","KPI frameworks · reporting","Salesforce CRM implementation","AI-driven workflows · automation"]}
+    ]
+  },
+  ru: {
+    "brand":"Юрий Подольный",
+    "hero.eyebrow":"Маркетинговая трансформация · Дубай",
+    "hero.title.l1":"Юрий","hero.title.l2":"Подольный.",
+    "hero.sub":"Архитектор систем выручки, обеспечивших более AED 30 млрд годовых продаж недвижимости в Дубае.",
+    "hero.meta.l1":"Локация","hero.meta.l2":"Опыт","hero.meta.l2v":"15+ лет","hero.meta.l3":"Языки",
+    "hero.portrait.t":"Стратегия → Исполнение","hero.portrait.s":"Недвижимость · PropTech · Люкс",
+    "creds":["Bentley Home","Trussardi","Elie Saab","Versace","Dolce & Gabbana","Metropolitan Premium Properties","EVA Real Estate","Mira Developments","Экосистема DAMAC","Salesforce CRM","Google · Meta · масштаб"],
+    "stats.title":"Цифры,","stats.title.em":"которые говорят.",
+    "stats.lead":"Послужной список, выстроенный на нескольких рынках вокруг ответственности, governance и KPI-исполнения.",
+    "stats.s1":"Годовые продажи на пике","stats.s2":"Управляемая экспозиция портфеля","stats.s3":"Маркетинг и IT команда: с 1 до 120+","stats.s4":"ROI на масштабных digital-кампаниях",
+    "pulse.title":"Пульс рынка","pulse.title.em":"Дубая.",
+    "pulse.lead":"Взгляд оператора на последние 8 недель сделок с недвижимостью Дубая — стоимость, скорость и сдвиг в сторону стратегических приобретений.",
+    "pulse.card1.eyebrow":"Последняя неделя · 26 апр – 2 мая 2026",
+    "pulse.card1.sub":"≈ 3 540 сделок продаж: жилая, земельные участки, здания.",
+    "pulse.card1.wow":"к пред. неделе","pulse.card1.mom":"MoM (апрель vs март)","pulse.card1.yoy":"YoY (апрель 2025)",
+    "pulse.card2.eyebrow":"Сравнительный срез",
+    "pulse.card2.l1":"Та же неделя · 2025","pulse.card2.l2":"Изменение YoY","pulse.card2.l3":"Апрель 2026, итого","pulse.card2.l4":"Март 2026, итого","pulse.card2.l5":"Доля off-plan","pulse.card2.l6":"Сделки за наличные",
+    "pulse.card2.note":"Источники: Dubai Land Department (DLD) · Dubai REST · еженедельные трекеры Property Monitor, 1 марта – 2 мая 2026.",
+    "pulse.tbl.h1":"Неделя","pulse.tbl.h2":"Объём (млрд AED)","pulse.tbl.h3":"Сделки","pulse.tbl.h4":"Δ к пред. неделе","pulse.tbl.h5":"Комментарий",
+    "exp.title":"Избранная","exp.title.em":"траектория.",
+    "exp.lead":"От масштабирования маркетинговой машины глобального люкс-девелопера до вывода брокерской компании в прибыль за 6 месяцев — на стыке стратегии и исполнения.",
+    "skills.title":"Операционные","skills.title.em":"компетенции.",
+    "skills.lead":"Там, где стратегия становится структурой, а структура — измеримой, повторяемой выручкой.",
+    "contact.eyebrow":"Прямая линия",
+    "contact.title.l1":"Давайте построим следующую","contact.title.l2":"систему роста.",
+    "contact.body":"Fractional CMO, growth-консалтинг, программы трансформации, PropTech go-to-market — Дубай, GCC и далее.",
+    "contact.email":"Email","contact.phone":"Телефон · Дубай",
+    "footer.left":"© 2026 Юрий Подольный. Дизайн сделан в Дубае.","footer.right":"Данные: DLD · Dubai REST · Property Monitor",
+    "weeks":[
+      {d:"1 – 7 марта",v:"11.86",t:"3 437",delta:"—",note:"Уверенный старт"},
+      {d:"8 – 14 марта",v:"12.40",t:"3 730",delta:"+4.6%",note:"Спрос на off-plan растёт"},
+      {d:"15 – 21 марта",v:"12.80",t:"3 860",delta:"+3.2%",note:"Земля +14.3%"},
+      {d:"22 – 28 марта",v:"13.14",t:"4 028",delta:"+2.7%",note:"Финиш Q1, всплеск"},
+      {d:"29 марта – 4 апреля",v:"12.50",t:"3 810",delta:"−4.9%",note:"Переходная неделя"},
+      {d:"5 – 11 апреля",v:"16.73",t:"4 210",delta:"+33.8%",note:"Рекордная неделя"},
+      {d:"12 – 18 апреля",v:"11.30",t:"3 612",delta:"−32.5%",note:"Объём остывает"},
+      {d:"19 – 25 апреля",v:"10.95",t:"3 480",delta:"−3.1%",note:"Стратегические покупки"},
+      {d:"26 апреля – 2 мая",v:"11.50",t:"3 540",delta:"+5.0%",note:"Последняя неделя · в процессе",last:true}
+    ],
+    "exp":[
+      {y:"2026 — наст.",r:"Стратегический советник · Fractional CMO",co:"Независимый · Дубай",d:"Строю full-funnel системы роста, консультирую по go-to-market в UAE/GCC, применяю AI в маркетинговых операциях для high-growth и PropTech."},
+      {y:"2025 — 2026",r:"Управляющий партнёр · Генеральный директор",co:"EVA Real Estate · Дубай",d:"Вывел убыточную брокерскую компанию в прибыль за 6 месяцев. С нуля построил отдел вторичного рынка, в 3 раза увеличил конверсию lead → встреча через AI-квалификацию."},
+      {y:"2024 — 2025",r:"Head of Marketing",co:"Mira Developments · Дубай",d:"Полный sell-out Mira Villas by Bentley Home за 3 месяца. Запуск и sell-out Trussardi Residences. Работа с Bentley Home, Trussardi, Elie Saab, Versace, D&G."},
+      {y:"2017 — 2024",r:"Head of Marketing",co:"Metropolitan Premium Properties · Дубай",d:"Масштабирование годовых продаж с AED 5B до AED 30B. Маркетинг и IT с 1 до 120+ человек. Performance-бюджеты $2–5M в месяц на Google и Meta."},
+      {y:"2015 — 2017",r:"Product & Growth Lead",co:"Golden Goose · Москва",d:"Запустил SaaS-affiliate платформу с нуля до окупаемости за 6 месяцев. 15 000+ паблишеров за 4 месяца. Рост выручки 45% MoM."},
+      {y:"2013 — 2015",r:"Основатель",co:"Digital Marketing Agency · Красноярск / Москва",d:"Полносервисное digital-агентство. До 50× прирост CRO и до 3× выручки клиентов на paid media, SEO, CRM и конверсионной оптимизации."}
+    ],
+    "skills":[
+      {n:"01",t:"Стратегия роста",l:["Full-funnel системы выручки","Ценообразование под HNW/UHNW","UAE · GCC · международный GTM","Web3 / токенизированная недвижимость"]},
+      {n:"02",t:"Performance маркетинг",l:["Google · Meta · Yandex в масштабе","Бюджеты $2–5M в месяц","SEO · CRO · архитектура CRM","Дизайн воронки lead → revenue"]},
+      {n:"03",t:"Трансформация",l:["Структурирование орг. и governance","KPI-фреймворки · отчётность","Внедрение Salesforce CRM","AI-процессы · автоматизация"]}
+    ]
+  },
+  ar: {
+    "brand":"يوري بودولني",
+    "hero.eyebrow":"تحوّل التسويق · دبي",
+    "hero.title.l1":"يوري","hero.title.l2":"بودولني.",
+    "hero.sub":"مهندس أنظمة الإيرادات وراء أكثر من ٣٠ مليار درهم من مبيعات العقارات السنوية في دبي.",
+    "hero.meta.l1":"المقر","hero.meta.l2":"الخبرة","hero.meta.l2v":"+١٥ سنة","hero.meta.l3":"اللغات",
+    "hero.portrait.t":"الاستراتيجية ← التنفيذ","hero.portrait.s":"عقارات · بروبتك · فاخر",
+    "creds":["Bentley Home","Trussardi","Elie Saab","Versace","Dolce & Gabbana","ميتروبوليتان بريميوم","إيفا العقارية","ميرا للتطوير","منظومة داماك","سيلزفورس CRM","تشغيل بحجم Google وMeta"],
+    "stats.title":"أرقام","stats.title.em":"تتحدث.",
+    "stats.lead":"سجل عمل بُني عبر أسواق متعددة حول المساءلة، الحوكمة، والتنفيذ المرتكز على مؤشرات الأداء.",
+    "stats.s1":"المبيعات السنوية في الذروة","stats.s2":"حجم المحفظة المُدارة","stats.s3":"بناء فريق تسويق وتقنية من ١ إلى +١٢٠","stats.s4":"عائد على الاستثمار في حملات رقمية كبرى",
+    "pulse.title":"نبض سوق","pulse.title.em":"دبي.",
+    "pulse.lead":"قراءة مشغّل لآخر ٨ أسابيع من معاملات عقارات دبي — القيمة، السرعة، والتحوّل نحو الاستحواذات الاستراتيجية.",
+    "pulse.card1.eyebrow":"الأسبوع الماضي · ٢٦ أبريل – ٢ مايو ٢٠٢٦",
+    "pulse.card1.sub":"≈ ٣٬٥٤٠ معاملة بيع: سكني، أراضٍ، ومبانٍ.",
+    "pulse.card1.wow":"مقابل الأسبوع السابق","pulse.card1.mom":"شهرياً (أبريل مقابل مارس)","pulse.card1.yoy":"سنوياً (أبريل ٢٠٢٥)",
+    "pulse.card2.eyebrow":"قراءة مقارنة",
+    "pulse.card2.l1":"نفس الأسبوع · ٢٠٢٥","pulse.card2.l2":"تغير القيمة سنوياً","pulse.card2.l3":"إجمالي أبريل ٢٠٢٦","pulse.card2.l4":"إجمالي مارس ٢٠٢٦","pulse.card2.l5":"حصة Off-plan","pulse.card2.l6":"المعاملات النقدية",
+    "pulse.card2.note":"المصادر: دائرة الأراضي والأملاك في دبي · تطبيق دبي ريست · تقارير Property Monitor الأسبوعية، ١ مارس – ٢ مايو ٢٠٢٦.",
+    "pulse.tbl.h1":"الأسبوع","pulse.tbl.h2":"القيمة (مليار درهم)","pulse.tbl.h3":"المعاملات","pulse.tbl.h4":"التغير الأسبوعي","pulse.tbl.h5":"ملاحظة",
+    "exp.title":"مسار","exp.title.em":"مختار.",
+    "exp.lead":"من توسيع محرك تسويق مطوّر فاخر عالمي إلى تحويل وسيط عقاري خاسر إلى مربح في ستة أشهر — على حافة الاستراتيجية والتنفيذ.",
+    "skills.title":"قدرات","skills.title.em":"تشغيلية.",
+    "skills.lead":"حيث تتحوّل الاستراتيجية إلى بنية، وتتحوّل البنية إلى إيرادات قابلة للقياس والتكرار.",
+    "contact.eyebrow":"اتصال مباشر",
+    "contact.title.l1":"لنبنِ نظام","contact.title.l2":"النموّ القادم.",
+    "contact.body":"لارتباطات Fractional CMO، استشارات النمو، برامج التحوّل، وإطلاق منتجات PropTech — دبي، الخليج، وما بعدهما.",
+    "contact.email":"بريد إلكتروني","contact.phone":"هاتف · دبي",
+    "footer.left":"© ٢٠٢٦ يوري بودولني. صُمّم في دبي.","footer.right":"البيانات: DLD · دبي ريست · Property Monitor",
+    "weeks":[
+      {d:"١ – ٧ مارس",v:"١١٫٨٦",t:"٣٬٤٣٧",delta:"—",note:"بداية ثابتة"},
+      {d:"٨ – ١٤ مارس",v:"١٢٫٤٠",t:"٣٬٧٣٠",delta:"+٤٫٦٪",note:"تنامي الطلب على Off-plan"},
+      {d:"١٥ – ٢١ مارس",v:"١٢٫٨٠",t:"٣٬٨٦٠",delta:"+٣٫٢٪",note:"الأراضي +١٤٫٣٪"},
+      {d:"٢٢ – ٢٨ مارس",v:"١٣٫١٤",t:"٤٬٠٢٨",delta:"+٢٫٧٪",note:"موجة ختام الربع"},
+      {d:"٢٩ مارس – ٤ أبريل",v:"١٢٫٥٠",t:"٣٬٨١٠",delta:"−٤٫٩٪",note:"أسبوع انتقالي"},
+      {d:"٥ – ١١ أبريل",v:"١٦٫٧٣",t:"٤٬٢١٠",delta:"+٣٣٫٨٪",note:"أسبوع قياسي"},
+      {d:"١٢ – ١٨ أبريل",v:"١١٫٣٠",t:"٣٬٦١٢",delta:"−٣٢٫٥٪",note:"تباطؤ الحجم"},
+      {d:"١٩ – ٢٥ أبريل",v:"١٠٫٩٥",t:"٣٬٤٨٠",delta:"−٣٫١٪",note:"استحواذات استراتيجية"},
+      {d:"٢٦ أبريل – ٢ مايو",v:"١١٫٥٠",t:"٣٬٥٤٠",delta:"+٥٫٠٪",note:"الأسبوع الأخير · جارٍ",last:true}
+    ],
+    "exp":[
+      {y:"٢٠٢٦ — حالياً",r:"مستشار استراتيجي · Fractional CMO",co:"مستقل · دبي",d:"بناء أنظمة نمو شاملة للقمع، استشارات Go-to-Market في الإمارات والخليج، وتطبيق الذكاء الاصطناعي في عمليات التسويق."},
+      {y:"٢٠٢٥ — ٢٠٢٦",r:"شريك إداري · مدير عام",co:"إيفا العقارية · دبي",d:"حوّلت وسيطاً عقارياً خاسراً إلى مربح خلال ٦ أشهر. أسّست قسم السوق الثانوي من الصفر، وضاعفت تحويل العميل المحتمل إلى لقاء ثلاث مرات."},
+      {y:"٢٠٢٤ — ٢٠٢٥",r:"رئيس التسويق",co:"ميرا للتطوير · دبي",d:"بيع كامل لـ Mira Villas by Bentley Home في ٣ أشهر. إطلاق Trussardi Residences وبيعها مبكراً. شراكات مع Bentley Home، Trussardi، Elie Saab، Versace، D&G."},
+      {y:"٢٠١٧ — ٢٠٢٤",r:"رئيس التسويق",co:"ميتروبوليتان بريميوم · دبي",d:"توسيع المبيعات السنوية من ٥ إلى ٣٠ مليار درهم. بناء التسويق وتقنية المعلومات من ١ إلى +١٢٠ شخصاً. ميزانيات أداء شهرية ٢–٥ مليون دولار على Google وMeta."},
+      {y:"٢٠١٥ — ٢٠١٧",r:"قائد المنتج والنمو",co:"غولدن غوس · موسكو",d:"إطلاق منصة SaaS أفلييت من الصفر إلى التعادل في ٦ أشهر. ضم أكثر من ١٥٬٠٠٠ ناشر في ٤ أشهر. نمو إيرادات ٤٥٪ شهرياً."},
+      {y:"٢٠١٣ — ٢٠١٥",r:"مؤسس",co:"وكالة تسويق رقمي · كراسنويارسك / موسكو",d:"وكالة رقمية متكاملة. تحسين CRO حتى ٥٠ ضعفاً ومضاعفة إيرادات العملاء حتى ٣ أضعاف عبر الإعلانات المدفوعة، SEO، CRM، وتحسين التحويل."}
+    ],
+    "skills":[
+      {n:"٠١",t:"استراتيجية النمو",l:["أنظمة إيرادات شاملة للقمع","تسعير لأصحاب الثروات والثروات الفائقة","الإمارات · الخليج · الأسواق الدولية","Web3 / تمليك العقارات بالرموز"]},
+      {n:"٠٢",t:"تسويق الأداء",l:["Google · Meta · Yandex بحجم كبير","ميزانيات شهرية ٢–٥ مليون دولار","SEO · CRO · بنية CRM","تصميم قمع من العميل إلى الإيراد"]},
+      {n:"٠٣",t:"التحوّل",l:["هيكلة المنظمة والحوكمة","أُطر مؤشرات الأداء · التقارير","تطبيق Salesforce CRM","عمليات مدفوعة بالذكاء الاصطناعي · الأتمتة"]}
+    ]
+  }
+};
+
+// language switching
+const html = document.documentElement;
+let curLang = (localStorage.getItem("lang")||navigator.language||"en").slice(0,2);
+if(!I18N[curLang]) curLang = "en";
+
+function applyLang(lang){
+  curLang = lang;
+  html.lang = lang;
+  html.dir = lang === "ar" ? "rtl" : "ltr";
+  localStorage.setItem("lang", lang);
+
+  document.querySelectorAll("[data-i18n]").forEach(el=>{
+    const k = el.getAttribute("data-i18n");
+    const v = I18N[lang][k];
+    if(typeof v === "string") el.textContent = v;
+  });
+
+  // creds row
+  const credsTrack = document.getElementById("creds-row");
+  const items = I18N[lang].creds;
+  credsTrack.innerHTML = items.concat(items).map(c=>`<span>${c}</span>`).join("");
+
+  // bars
+  const weeks = I18N[lang].weeks;
+  const max = Math.max(...weeks.map(w=>parseFloat(w.v)));
+  const bars = document.getElementById("bars");
+  bars.innerHTML = weeks.slice(0,8).map((w,i)=>{
+    const h = (parseFloat(w.v)/max)*100;
+    const isLast = i === 7;
+    return `<div class="bar ${isLast?"last":""}" style="height:${h}%" title="${w.d}: AED ${w.v}B"></div>`;
+  }).join("");
+  document.getElementById("bar-axis").innerHTML = weeks.slice(0,8).map((w,i)=>`<div>W${i+1}</div>`).join("");
+
+  // table
+  document.getElementById("weekly-body").innerHTML = weeks.map((w,i)=>`
+    <tr class="${w.last?'last-row':''}">
+      <td>${(lang==='ar'?(['١','٢','٣','٤','٥','٦','٧','٨','٩'])[i]:String(i+1).padStart(2,'0'))}</td>
+      <td>${w.d}</td>
+      <td><span class="v">${w.v}</span></td>
+      <td>${w.t}</td>
+      <td style="color:${w.delta.includes('−')?'#9C2222':(w.delta.includes('+')?'#1F5E3A':'var(--ink-2)')}">${w.delta}</td>
+      <td style="color:var(--ink-2)">${w.note}</td>
+    </tr>`).join("");
+
+  // experience
+  document.getElementById("exp-list").innerHTML = I18N[lang].exp.map(e=>`
+    <div class="exp-item reveal in">
+      <div class="exp-year">${e.y}</div>
+      <div class="exp-role">${e.r}<span class="co">${e.co}</span></div>
+      <div class="exp-desc">${e.d}</div>
+    </div>`).join("");
+
+  // skills
+  document.getElementById("skills-grid").innerHTML = I18N[lang].skills.map(s=>`
+    <div class="cluster reveal in">
+      <span class="num-mark">${s.n}</span>
+      <h3>${s.t}</h3>
+      <ul>${s.l.map(it=>`<li>${it}</li>`).join("")}</ul>
+    </div>`).join("");
+
+  // pressed state
+  document.querySelectorAll("nav.langs button").forEach(b=>{
+    b.setAttribute("aria-pressed", b.dataset.lang===lang ? "true":"false");
+  });
+}
+
+document.querySelectorAll("nav.langs button").forEach(b=>{
+  b.addEventListener("click", ()=>applyLang(b.dataset.lang));
+});
+
+applyLang(curLang);
+
+// Sticky corgi walker — translates horizontally as the user scrolls
+(function(){
+  const corgi = document.getElementById("corgi");
+  if(!corgi) return;
+  let lastY = window.scrollY;
+  let raf = 0;
+  function update(){
+    raf = 0;
+    const y = window.scrollY;
+    const max = Math.max(1, document.documentElement.scrollHeight - window.innerHeight);
+    const progress = Math.min(1, Math.max(0, y / max));
+    const corgiW = corgi.offsetWidth || 120;
+    const span = window.innerWidth - corgiW - 24;
+    const cx = progress * span;
+    corgi.style.setProperty("--cx", cx + "px");
+    if(y > lastY + 1) corgi.classList.remove("flip");        // scrolling down = walk right
+    else if(y < lastY - 1) corgi.classList.add("flip");       // scrolling up = walk left
+    lastY = y;
+  }
+  window.addEventListener("scroll", ()=>{ if(!raf) raf = requestAnimationFrame(update); }, {passive:true});
+  window.addEventListener("resize", ()=>{ if(!raf) raf = requestAnimationFrame(update); });
+  update();
+})();
+
+// Reveal on scroll — IO with safety fallback for static / print / screenshot rendering
+const io = new IntersectionObserver(es=>{
+  es.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add("in"); io.unobserve(e.target); } });
+},{rootMargin:"0px 0px 0px 0px",threshold:0});
+document.querySelectorAll(".reveal").forEach(el=>io.observe(el));
+// Fallback: ensure everything is visible within 1.2s no matter what
+window.addEventListener("load", ()=>{
+  setTimeout(()=>{
+    document.querySelectorAll(".reveal:not(.in)").forEach(el=>el.classList.add("in"));
+  }, 1200);
+});
+</script>
+</body>
+</html>
